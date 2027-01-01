@@ -4,6 +4,8 @@ Game nhập vai điều tra trên Windows 64-bit. Tạo nhân vật, tự khám 
 
 ## [Tải Quỷ Bí cho Windows](https://github.com/qtamtensor05/QuyBi-Releases/releases/latest/download/QuyBi-Launcher.exe)
 
+**Đang dùng launcher 1.34?** Đóng launcher cũ và tải lại tệp ở trên để nhận giao diện tiếng Việt mới. Bạn có thể thay tệp cũ mà không cần gỡ game hay xóa hồ sơ.
+
 1. Lưu **QuyBi-Launcher.exe** vào nơi bạn muốn, chẳng hạn Desktop.
 2. Mở tệp và chọn **Cài đặt và chơi**. Cần Internet cho lần cài đầu.
 3. Mỗi lần chơi sau, mở lại launcher. Khi có phiên bản mới, chọn **Cập nhật và chơi**. Khi mất mạng, chọn **Chơi ngoại tuyến**.
